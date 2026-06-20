@@ -12,3 +12,7 @@ def health():
 
 if __name__ == "__main__":
     app.run(host="0.0.0.0", port=5000)
+    # app.py లో కొత్త route add చేశావు
+@app.route("/login")
+def login():
+    return jsonify({"message": "Login page coming soon!"})
